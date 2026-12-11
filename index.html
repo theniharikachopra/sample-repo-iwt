@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .road{
+            width: 600px;
+            height: 280px;
+            background-color: lightgray;
+            border: 3px solid black;
+        }
+        h1{
+            color: white;
+            font-size: 50px;
+            font-weight: 600;
+        }
+        .car{
+            width: 80px;
+            height: 40px;
+            background-color: red;
+            border: 1px solid black;
+            margin: 10px;
+            padding: 10px;
+            animation-name: car;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            animation-delay: 1s;
+            
+        }
+        .road:hover .car{
+            animation-play-state: paused;
+        }
+        @keyframes car{
+            0%{
+                transform: translateX(0px) rotate(0deg);
+            }
+            20%{
+                transform: translateX(500px) rotate(0deg);
+            }
+            50%{
+                transform: translate(500px,250px) rotate(90deg);
+                
+               
+            }
+            75%{
+                transform: translate(0px,250px) ;
+            }
+            100%{
+                transform: translate(0px,0px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="road">
+        
+         <div class="car">
+            <p>CAR</p>
+    </div>
+     <h1>
+        ----- ----- ----- ----- ----- -----
+     </h1>
+    </div>
+   
+</body>
+</html>
